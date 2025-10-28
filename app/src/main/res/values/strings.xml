@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Lifecycle Counter</string>
+    <string name="create">onCreate(): executed %1$d times</string>
+    <string name="start">onStart(): executed %1$d times</string>
+    <string name="restart">onRestart(): executed %1$d times</string>
+    <string name="resume">onResume(): executed %1$d times</string>
+    <string name="pause">onPause(): executed %1$d times</string>
+    <string name="stop">onStop(): executed %1$d times</string>
+    <string name="destroy">onDestroy(): executed %1$d times</string>
+</resources>

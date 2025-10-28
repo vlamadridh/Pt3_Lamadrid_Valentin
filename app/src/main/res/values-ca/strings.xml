@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Comptador de Cicle de Vida</string>
+    <string name="create">onCreate(): s’ha executat %1$d cops</string>
+    <string name="start">onStart(): s’ha executat %1$d cops</string>
+    <string name="restart">onRestart(): s’ha executat %1$d cops</string>
+    <string name="resume">onResume(): s’ha executat %1$d cops</string>
+    <string name="pause">onPause(): s’ha executat %1$d cops</string>
+    <string name="stop">onStop(): s’ha executat %1$d cops</string>
+    <string name="destroy">onDestroy(): s’ha executat %1$d cops</string>
+</resources>
